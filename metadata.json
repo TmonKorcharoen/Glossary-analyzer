@@ -1,0 +1,5 @@
+{
+  "name": "Thai-English Glossary Analyzer",
+  "description": "Analyze documents to extract and manage Thai-English glossary terms with AI-powered definitions and categories.",
+  "requestFramePermissions": []
+}
